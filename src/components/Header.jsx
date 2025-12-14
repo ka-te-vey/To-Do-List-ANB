@@ -10,7 +10,6 @@ export default function Header() {
         </h1>
         <Zap className="text-blue-400 animate-pulse" size={40} />
       </div>
-      <p className="text-blue-200 text-lg font-medium">Your productivity powerhouse</p>
     </div>
   );
 }

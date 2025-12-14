@@ -8,7 +8,7 @@ export default function TodoItem({ todo, toggleTodo, deleteTodo, toggleProcessin
           onClick={() => toggleTodo(todo.id)}
           className={`flex-shrink-0 w-8 h-8 rounded-xl border-2 flex items-center justify-center transition-all transform hover:scale-110 ${
             todo.completed
-              ? 'bg-gradient-to-r from-green-500 to-emerald-500 border-green-400 shadow-lg shadow-green-500/50'
+              ? 'bg-green-600 border-green-600 shadow-lg shadow-green-600/50'
               : 'border-gray-400 hover:border-blue-400 hover:shadow-lg hover:shadow-blue-500/30'
           }`}
         >
